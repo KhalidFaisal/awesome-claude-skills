@@ -10,3 +10,5 @@
 | **Design Critique Assistant** | Provide constructive feedback on design uploads | 🔗 |
 | **Brand Voice Translator** | Rephrase text to fit consistent brand tone | 🔗 |
 | **Social Media Visual Composer** | Create visuals + text overlays for brand posts | 🔗 |
+
+- **OrkasVideoStudio** — MIT-licensed, local-first TypeScript CLI and MCP toolkit for coding agents to compose, edit, generate, and assemble videos from editable `plan.json` timelines. [Documentation and Claude Code setup](https://github.com/Orkas-AI/Orkas-VideoStudio#drive-it-from-your-coding-agent)
